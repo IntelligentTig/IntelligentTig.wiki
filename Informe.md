@@ -1,4 +1,4 @@
-# **INTELLIGENT TIG**
+# INTELLIGENT TIG
 ### Proyecto creado por Manuel Pesantez y Ander Irizabal.
 
 ## Introducción
