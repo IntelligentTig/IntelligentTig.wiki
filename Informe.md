@@ -9,7 +9,7 @@ En este proyecto consiste crear una herramienta de aprendizaje de TIG. La TIG es
 Su función principal será de aprender a trabajar con ella sin soldar. Esta compuesta de dos sensores uno sera el que nos proporcionara la información de los grados donde nos los mostrará en un display y mediante un WRGB, el otro seria el de  distancia el cual nos indicara la distancia adecuada para soldar que nos lo mostrará mediante leds.
 
 ## Esquema
-![](https://drive.google.com/drive/u/2/my-drive)
+![](https://drive.google.com/drive/u/2/recent)
 
 ## Arduino Nano 
 
