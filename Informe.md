@@ -18,7 +18,11 @@ En nuestro proyecto es el que controla nuestra herramienta. El cual está situad
 
 ![](https://www.elektor.com/media/catalog/product/cache/2a84d7e3cda01dc1fff5b0183d7be2d5/a/r/arduinonanofront_3_sm_1.jpg)
 
-Caracteristicas:
+**Caracteristicas:**
+
+![](https://raw.githubusercontent.com/IntelligentTig/IntelligentTig/master/imagenes/nano.jpg)
+
+Giroscopio
 
 
 
@@ -27,6 +31,14 @@ Caracteristicas:
 ## Presupuesto
 ## Conclusiones
 ## Referencias
+Las librerías con los programas de ejemplo los he obtenido de los siguientes enlaces:
+
+https://www.luisllamas.es/conectar-arduino-a-una-pantalla-oled-de-0-96/
+
+https://github.com/ElektronikaDonBosco/Inclinometro
+
+
+
 ### 3D
      
 
