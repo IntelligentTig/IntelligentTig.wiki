@@ -28,8 +28,8 @@ EL MPU6050 es una unidad de medición inercial o IMU de 6 grados de libertad pue
 
 
 ## Sensor de distancia
-VL53LOX:  es un dispositivo que permite medir la distancia con una alta precisión.Nosotros mediante arduino programaremos unos rangos, de los cuales nos dirán si están a una distancia correcta o no. 
-
+VL53LOX:  es un dispositivo que permite medir la distancia con una alta precisión.Nosotros mediante arduino programaremos unos rangos, de los cuales nos dirán si están a una distancia correcta o no.
+![](https://raw.githubusercontent.com/IntelligentTig/IntelligentTig/master/imagenes/distancia.jpg)
 
  
 
