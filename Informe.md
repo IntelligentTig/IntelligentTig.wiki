@@ -16,7 +16,7 @@ Su función principal será de aprender a trabajar con ella sin soldar. Esta com
 La placa Arduino Nano es una placa de prueba pequeña y completa basada en ATmega328.Solo carece de jack de alimentación DC y funciona con un cable Mini-B USB en lugar de uno estándar.
 En nuestro proyecto es el que controla nuestra herramienta. El cual está situado dentro de una caja para protegerlo y ocultarlo.
 
-![](https://www.elektor.com/media/catalog/product/cache/2a84d7e3cda01dc1fff5b0183d7be2d5/a/r/arduinonanofront_3_sm_1.jpg)
+![](https://raw.githubusercontent.com/IntelligentTig/IntelligentTig/master/imagenes/arduino.jpg)
 
 **Caracteristicas:**
 
@@ -24,6 +24,8 @@ En nuestro proyecto es el que controla nuestra herramienta. El cual está situad
 
 ## Giroscopio
 EL MPU6050 es una unidad de medición inercial o IMU de 6 grados de libertad pues combina un acelerómetro de 3 ejes y un giroscopio de 3 ejes. Nosotros lo utilizaremos para saber en qué grados se mueve nuestra herramienta al instante en una pantalla que añadiremos.
+
+
 
 
 
