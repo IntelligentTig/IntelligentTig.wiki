@@ -18,6 +18,10 @@ En nuestro proyecto es el que controla nuestra herramienta. El cual está situad
 
 ![](https://www.elektor.com/media/catalog/product/cache/2a84d7e3cda01dc1fff5b0183d7be2d5/a/r/arduinonanofront_3_sm_1.jpg)
 
+Caracteristicas:
+
+
+
 
 ## Listado de Materiales
 ## Presupuesto
