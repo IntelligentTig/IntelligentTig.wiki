@@ -25,16 +25,11 @@ En nuestro proyecto es el que controla nuestra herramienta. El cual está situad
 ## Giroscopio
 EL MPU6050 es una unidad de medición inercial o IMU de 6 grados de libertad pues combina un acelerómetro de 3 ejes y un giroscopio de 3 ejes. Nosotros lo utilizaremos para saber en qué grados se mueve nuestra herramienta al instante en una pantalla que añadiremos.
 
-![](https://raw.githubusercontent.com/IntelligentTig/IntelligentTig/master/imagenes/giroescopio.jpg)
 
 ## Sensor de distancia
 VL53LOX:  es un dispositivo que permite medir la distancia con una alta precisión.Nosotros mediante arduino programaremos unos rangos, de los cuales nos dirán si están a una distancia correcta o no. 
 
-Para ello utilizaremos tres leds que dirán.
 
-1º rojo: la distancia es muy cerca.
-2º verde :la distancia es correcta. 
-3º rojo: la distancia fuera de rango.
  
 
 
