@@ -22,7 +22,11 @@ En nuestro proyecto es el que controla nuestra herramienta. El cual está situad
 
 ![](https://raw.githubusercontent.com/IntelligentTig/IntelligentTig/master/imagenes/nano.jpg)
 
-Giroscopio
+## Giroscopio
+EL MPU6050 es una unidad de medición inercial o IMU de 6 grados de libertad pues combina un acelerómetro de 3 ejes y un giroscopio de 3 ejes. Nosotros lo utilizaremos para saber en qué grados se mueve nuestra herramienta al instante en una pantalla que añadiremos.
+
+
+
 
 
 
@@ -37,9 +41,7 @@ https://www.luisllamas.es/conectar-arduino-a-una-pantalla-oled-de-0-96/
 
 https://github.com/ElektronikaDonBosco/Inclinometro
 
-
-
-### 3D
+**3D**
      
 
 
