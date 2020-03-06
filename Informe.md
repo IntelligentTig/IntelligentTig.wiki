@@ -12,6 +12,7 @@ Su función principal será de aprender a trabajar con ella sin soldar. Esta com
 ![](https://drive.google.com/drive/u/2/recent)
 
 ## Arduino Nano 
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftienda.bricogeek.com%2Farduino%2F12-arduino-nano.html&psig=AOvVaw2hOxkVEqhjyRAjy2P7VbTM&ust=1583569992820000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPCU9ZG4hegCFQAAAAAdAAAAABAK)
 
 ## Listado de Materiales
 ## Presupuesto
