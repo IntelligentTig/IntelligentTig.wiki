@@ -61,13 +61,17 @@ CONEXIONES ARDUINO Y WRGB
 ## Chasis
 El chasis seria una replica exacta de la herramienta original para simular que estamos cogiendo la misma herramienta. Nuestra réplica es de PLA hecha en la impresora 3D.
 
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/chasis.jpg)
+
+
+
  
 
  
 
 
 
-
+## Puesto a punto y ajustes
 ## Listado de Materiales
 ## Presupuesto
 ## Conclusiones
