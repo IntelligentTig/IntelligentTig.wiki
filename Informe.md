@@ -57,6 +57,12 @@ Nosotros lo utilizaremos para saber en qué grados esta nuestra herramienta, es 
 CONEXIONES ARDUINO Y WRGB
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/DATARGB.jpg) 
+
+## Chasis
+El chasis seria una replica exacta de la herramienta original para simular que estamos cogiendo la misma herramienta. Nuestra réplica es de PLA hecha en la impresora 3D.
+
+ 
+
  
 
 
