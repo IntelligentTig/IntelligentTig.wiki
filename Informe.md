@@ -32,6 +32,10 @@ VL53LOX:  es un dispositivo que permite medir la distancia con una alta precisi√
 ![](https://raw.githubusercontent.com/IntelligentTig/IntelligentTig/master/imagenes/distancia.jpg)
 
 ## Pantalla Oled
+Pantalla LCD OLED de 0.96 pulgadas que ser√° la encargada de displayar los datos de nuestro giroscopio al instante para que
+podamos visualizarlo.
+
+
 
 
  
