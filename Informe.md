@@ -39,7 +39,8 @@ VL53LOX:  es un dispositivo que permite medir la distancia con una alta precisi�
 ## Pantalla Oled
 Pantalla LCD OLED de 0.96 pulgadas que será la encargada de displayar los datos de nuestro giroscopio al instante para que
 podamos visualizarlo.
-![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/OLED.jpg)
+
+
 
 ## WRGB
 El led RGB (Red, Green, Blue) es un led que combina estos tres colores para formar más de 16 millones de tonos de luz. De esta forma, dependiendo de la tonalidad pasada como parámetro, podemos emitir un colo de luz u otro.
@@ -48,7 +49,11 @@ Los colores del Led RGB vienen representados con números comprendidos entre el 
 
 Nosotros lo utilizaremos para saber en qué grados esta nuestra herramienta, es decir, como una especie de memoria, ya que según en el ángulo que esté la tig varia el color del RGB, para ello nos guiaremos con la rueda de newton
 
-![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/RGB.jpg)  ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/rueda%20newton.jpg)
+ ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/rueda%20newton.jpg)
+
+CONEXIONES ARDUINO Y WRGB
+
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/DATARGB.jpg) 
  
 
 
