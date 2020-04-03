@@ -80,6 +80,7 @@ https://github.com/ElektronikaDonBosco/Inclinometro
 
 **3D**
 La pagina donde hemos buscado partes, para completar el chasis.
+
 https://www.thingiverse.com/
 
      
