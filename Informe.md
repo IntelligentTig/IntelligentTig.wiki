@@ -79,6 +79,9 @@ https://www.luisllamas.es/conectar-arduino-a-una-pantalla-oled-de-0-96/
 https://github.com/ElektronikaDonBosco/Inclinometro
 
 **3D**
+La pagina donde hemos buscado partes, para completar el chasis.
+https://www.thingiverse.com/
+
      
 
 
