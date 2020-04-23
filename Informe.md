@@ -25,7 +25,7 @@ En nuestro proyecto es el que controla nuestra herramienta. El cual está situad
 ![](https://raw.githubusercontent.com/IntelligentTig/IntelligentTig/master/imagenes/nano.jpg)
 
 ### Giroscopio
-EL MPU6050 es una unidad de medición inercial o IMU de 6 grados de libertad pues combina un acelerómetro de 3 ejes y un giroscopio de 3 ejes. Nosotros lo utilizaremos para saber en qué grados se mueve nuestra herramienta al instante en una pantalla que añadiremos.
+EL MPU6050 es una unidad de medición inercial o IMU de 6 grados de libertad pues combina un acelerómetro de 3 ejes y un giroscopio de 3 ejes. Nosotros lo utilizaremos para saber en qué grados se mueve nuestra herramienta, para ello añadiremos una pantalla Oled. 
 ![](https://raw.githubusercontent.com/IntelligentTig/IntelligentTig/master/imagenes/giroescopio.jpg)
 
 CONEXIONES ENTRE ARDUINO Y MPU6050
@@ -73,11 +73,10 @@ El chasis seria una replica exacta de la herramienta original para simular que e
 
 
 
-## Puesto a punto y ajustes
-## Listado de Materiales
-## Presupuesto
-## Conclusiones
-## Referencias
+## 4 PUESTO A PUNTO Y TESTEO
+## 5 PRESUPUESTO
+## 6 CONCLUSIONES
+## 7 REFERENCIAS 
 Las librerías con los programas de ejemplo los he obtenido de los siguientes enlaces:
 
 https://www.luisllamas.es/conectar-arduino-a-una-pantalla-oled-de-0-96/
