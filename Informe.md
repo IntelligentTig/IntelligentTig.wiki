@@ -39,7 +39,8 @@ El integrado incorpora un emisor laser 940nm VCSEL (Vertical Cavity Surface-Emit
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/distancia-2.jpg)
 
-CONEXION CON ARUDINO 
+CONEXIONES ENTRE ARDUINO Y VL53LOX 
+
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/distanciaconexion.jpg)
 
@@ -48,9 +49,9 @@ CONEXION CON ARUDINO
 Pantalla LCD OLED de 0.96 pulgadas que será la encargada de displayar los datos de nuestro giroscopio al instante para que
 podamos visualizarlo.
 
-![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/OLED.jpg)
+CONEXIONES ENTRE ARDUINO Y PANTALLA OLED 
 
-
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/oledconexion.jpg)
 
 ### WRGB
 El led RGB (Red, Green, Blue) es un led que combina estos tres colores para formar más de 16 millones de tonos de luz. De esta forma, dependiendo de la tonalidad pasada como parámetro, podemos emitir un colo de luz u otro.
