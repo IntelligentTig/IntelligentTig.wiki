@@ -35,7 +35,14 @@ CONEXIONES ENTRE ARDUINO Y MPU6050
 ### Sensor de distancia
 VL53LOX: es un sensor de distancia infrarrojo láser, que podemos emplear junto con un procesador como Arduino para medir distancias milimétricas muy precisas.
 
-![](https://raw.githubusercontent.com/IntelligentTig/IntelligentTig/master/imagenes/distancia.jpg)
+El integrado incorpora un emisor laser 940nm VCSEL (Vertical Cavity Surface-Emitting Laser), un detector SPAD (Single Photon Avalanche Diodes) y la electrónica interna (denominada FlightSenseTM) que realiza los cálculos necesarios.
+
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/distancia-2.jpg)
+
+CONEXION CON ARUDINO 
+
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/distanciaconexion.jpg)
+
 
 ### Pantalla Oled
 Pantalla LCD OLED de 0.96 pulgadas que será la encargada de displayar los datos de nuestro giroscopio al instante para que
