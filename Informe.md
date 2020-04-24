@@ -73,14 +73,12 @@ El chasis seria una replica exacta de la herramienta original para simular que e
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/chasis.jpg)
 
 
-
- 
-
- 
-
-
-
 ## 4 PUESTO A PUNTO Y TESTEO
+
+Para la puesta a punto lo dividiremos en dos fases. La primera pensar y buscar información de aquello que deseas hacer, para después programarlo que sería el trabajo más complejo para nosotros ya que es la que nos ha llevado más tiempo, esfuerzo y aprendizaje. Para así poder ajustarlo de la forma deseada y que el programa fuera lo más preciso y sin errores.
+
+El segunda fase es la parte mecánica y electrónica de nuestro reto. Todo lo que lo completa desde el chasis, sensores, cableado. Para ello hemos dividido el trabajo en pequeños bloques  y al final uniendo todas esas partes hemos conseguido finalizar nuestro proyecto de la forma en la que nos lo propusimos. Una de las mayores dificultades aparte de la programación fue reducir todo para que formaran una pieza a escala original y que todas las partes cerraron y  así  conseguir los resultados deseados en el conjunto.
+
 ## 5 PRESUPUESTO
 ## 6 CONCLUSIONES
 ## 7 REFERENCIAS 
