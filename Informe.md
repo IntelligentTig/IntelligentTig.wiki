@@ -2,8 +2,7 @@
 ### Proyecto creado por Manuel Pesantez y Ander Irizabal.
 
 ## 1 INTRODUCCIÓN 
-
-En este proyecto consiste crear una herramienta de aprendizaje de TIG. La TIG es un proceso de soldadura de arco eléctrico, el objetivo principal es que los alumnos cuando se están iniciando en la soldadura aprendan a trabajar con ella y además no desechen tanto material en vano y  no exponer a alumnos sin experiencia a riesgos.
+La empresa IntelligenTig es un proyecto en cual se basa hacer una herramienta de trabajo para los alumnos de soldadura,que sera controlado por un arduino nano, ademas, de un sensor de proximidad VL53LOX, y un giroscopio MPU6050.   
   
 ## 2 REQUERIMIENTOS
 Su función principal será de aprender a trabajar con ella sin soldar. Esta compuesta de dos sensores uno sera el que nos proporcionara la información de los grados donde nos los mostrará en un display y mediante un WRGB, el otro seria el de  distancia el cual nos indicara la distancia adecuada para soldar que nos lo mostrará mediante leds.
@@ -34,7 +33,7 @@ CONEXIONES ENTRE ARDUINO Y MPU6050
 
 
 ### Sensor de distancia
-VL53LOX:  es un dispositivo que permite medir la distancia con una alta precisión.Nosotros mediante arduino programaremos unos rangos, de los cuales nos dirán si están a una distancia correcta o no.
+VL53LOX: es un sensor de distancia infrarrojo láser, que podemos emplear junto con un procesador como Arduino para medir distancias milimétricas muy precisas.
 
 ![](https://raw.githubusercontent.com/IntelligentTig/IntelligentTig/master/imagenes/distancia.jpg)
 
