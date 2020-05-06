@@ -10,7 +10,7 @@ Su función principal será de aprender a trabajar con ella sin soldar. Esta com
 ## 3 ESPECIFICACIONES 
 ### Esquema  
 
-![](https://raw.githubusercontent.com/IntelligentTig/IntelligentTig/master/imagenes/esquema.jpg)
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/esquema2.jpg)
 
 
 ### Arduino Nano
