@@ -80,7 +80,27 @@ Para la puesta a punto lo dividiremos en dos fases. La primera pensar y buscar i
 El segunda fase es la parte mecánica y electrónica de nuestro reto. Todo lo que lo completa desde el chasis, sensores, cableado. Para ello hemos dividido el trabajo en pequeños bloques  y al final uniendo todas esas partes hemos conseguido finalizar nuestro proyecto de la forma en la que nos lo propusimos. Una de las mayores dificultades aparte de la programación fue reducir todo para que formaran una pieza a escala original y que todas las partes cerraron y  así  conseguir los resultados deseados en el conjunto.
 
 ## 5 PRESUPUESTO
+Arduino
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/arduinopresupuesto.jpg)
+
+Giroscopio
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/giroscopiopresupuesto.jpg)
+
+Sensor de distancia
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/sensor%20de%20distancia%20presupuesto.jpg)
+
+Pantalla oled
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/pantalla%20oled%20presupuesto.jpg)
+ 
+Leds
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/LEDS.jpg)
+
+Cables
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/CABLE.jpg)
+ 
 ## 6 CONCLUSIONES
+Ha sido un reto complicado debido a la escasa información de un simulador de aprendizaje de TIG. Prácticamente casi todo el proyecto ha sido búsqueda de información y programación en Arduino. Añadir que utilizamos una plataforma llamada Trello y que gracias a ella hemos llevado bastante al día el proyecto con una buena organización y control del tiempo que disponíamos.
+
 ## 7 REFERENCIAS 
 Las librerías con los programas de ejemplo los he obtenido de los siguientes enlaces:
 
