@@ -24,7 +24,13 @@ En nuestro proyecto es el que controla nuestra herramienta. El cual está situad
 ![](https://raw.githubusercontent.com/IntelligentTig/IntelligentTig/master/imagenes/nano.jpg)
 
 ### Giroscopio
-EL MPU6050 es una unidad de medición inercial o IMU de 6 grados de libertad pues combina un acelerómetro de 3 ejes y un giroscopio de 3 ejes. Nosotros lo utilizaremos para saber en qué grados se mueve nuestra herramienta, para ello añadiremos una pantalla Oled. 
+(EL MPU6050 es una unidad de medición inercial o IMU de 6 grados de libertad pues combina un acelerómetro de 3 ejes y un giroscopio de 3 ejes. Nosotros lo utilizaremos para saber en qué grados se mueve nuestra herramienta, para ello añadiremos una pantalla Oled. )
+Primeramente vemos como funciona el giroscopio, como poder juntarlo a la pantalla y como programarlo para que nos display los grados en la pantalla.
+Ademas del sensor de distancia también como funciona y su calibración.
+
+El giroscopio detecta los grados en base a la fuerza gravitacional y en base a una calibración previa. Después la pantalla nos proporciona los datos
+del giroscopio de forma digital, en la cual podremos dividir los datos en ella para reflejar los grados de mas de un eje(X, Y o Z). El arduino seria el controlador del sensor giroscopio y de la pantalla. La programación será en arduino lenguaje C++.
+
 ![](https://raw.githubusercontent.com/IntelligentTig/IntelligentTig/master/imagenes/giroescopio.jpg)
 
 CONEXIONES ENTRE ARDUINO Y MPU6050
