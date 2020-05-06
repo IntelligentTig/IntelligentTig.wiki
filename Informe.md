@@ -159,6 +159,11 @@ La pagina donde hemos buscado partes, para completar el chasis.
 
 https://www.thingiverse.com/
 
+Tinkercad
+En esta pagina la hemos utilizado para simular las partes de nuestros proyectos.
+tinkercad.com
+
+
      
 
 
