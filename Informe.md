@@ -148,14 +148,21 @@ https://www.luisllamas.es/conectar-arduino-a-una-pantalla-oled-de-0-96/
 
 https://github.com/ElektronikaDonBosco/Inclinometro
 
+https://teslabem.com/arduino/tutorial-de-neopixel-con-arduino/
+
+https://naylampmechatronics.com/blog/45_Tutorial-MPU6050-Aceler%C3%B3metro-y-Giroscopio.html
+
+
 **3D**
 En esta pagina hemos buscado partes para completar el chasis.
 
 https://www.thingiverse.com/
 
-**Tinkercad** 
+**Tinkercad**
 
-En esta pagina la hemos utilizado para simular las partes de nuestros proyectos.
+https://www.tinkercad.com/
+ 
+
 
 
 
