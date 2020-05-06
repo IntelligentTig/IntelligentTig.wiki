@@ -129,16 +129,20 @@ Leds
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/LEDS.jpg)
 
 Cables
-
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/CABLE.jpg)
 
-## Total
-* Arduino:
-* Giroscopio:
-* Sensor de distancia:
-* Pantalla oled:
-* Leds:
-* Cables:
+WRGB
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/RGBpresupuesto.jpg)
+
+## Total precio:
+* Arduino:3,24€
+* Giroscopio: 0,53€
+* Sensor de distancia:1,96€
+* Pantalla oled:1,67€
+* Leds:0,94€
+* Cables:0,95€
+* WRGB:5,56€
+## Total presupuesto: 20,24€ gastos de envió incluidos. 
  
 ## 6 CONCLUSIONES
 Ha sido un reto complicado debido a la escasa información de un simulador de aprendizaje de TIG. Prácticamente casi todo el proyecto ha sido búsqueda de información y programación en Arduino. Añadir que utilizamos una plataforma llamada Trello y que gracias a ella hemos llevado bastante al día el proyecto con una buena organización y control del tiempo que disponíamos.
