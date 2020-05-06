@@ -2,7 +2,7 @@
 ### Proyecto creado por Manuel Pesantez y Ander Irizabal.
 
 ## 1 INTRODUCCIÓN 
-La empresa IntelligenTig es un proyecto en cual se basa hacer una herramienta de trabajo para los alumnos de soldadura,que sera controlado por un arduino nano, ademas, de un sensor de proximidad VL53LOX, y un giroscopio MPU6050.   
+La empresa intelligentTig tiene un proyecto de una herramienta para el departamento de soldadura, cubriendo la necesidad de un simulador como alternativa. La herramienta ofrece la posibilidad de hacer pruebas de mecanizado de soldadura sin utilizar gas ni distintos materiales necesarios para soldar, y sin exponer alumnos a riesgos.  
   
 ## 2 REQUERIMIENTOS
 Su función principal será de aprender a trabajar con ella sin soldar. Esta compuesta de dos sensores uno sera el que nos proporcionara la información de los grados donde nos los mostrará en un display y mediante un WRGB, el otro seria el de  distancia el cual nos indicara la distancia adecuada para soldar que nos lo mostrará mediante leds.
@@ -34,7 +34,7 @@ CONEXIONES ENTRE ARDUINO Y MPU6050
 
 
 ### Sensor de distancia
-VL53LOX: es un sensor de distancia infrarrojo láser, que podemos emplear junto con un procesador como Arduino para medir distancias milimétricas muy precisas.
+VL53LOX:Es un sensor de distancia infrarrojo láser, que podemos emplear junto con un procesador como Arduino para medir distancias milimétricas muy precisas.
 
 El integrado incorpora un emisor laser 940nm VCSEL (Vertical Cavity Surface-Emitting Laser), un detector SPAD (Single Photon Avalanche Diodes) y la electrónica interna (denominada FlightSenseTM) que realiza los cálculos necesarios.
 
