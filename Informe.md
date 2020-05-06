@@ -162,6 +162,8 @@ https://www.thingiverse.com/
 **Tinkercad** 
 
 En esta pagina la hemos utilizado para simular las partes de nuestros proyectos.
+[tinkercad]
+(tinkercad.com)
 
 
 
