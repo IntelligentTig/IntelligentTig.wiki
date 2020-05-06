@@ -111,9 +111,9 @@ Para la puesta a punto lo dividiremos en dos fases. La primera pensar y buscar i
 El segunda fase es la parte mecánica y electrónica de nuestro reto. Todo lo que lo completa desde el chasis, sensores, cableado. Para ello hemos dividido el trabajo en pequeños bloques  y al final uniendo todas esas partes hemos conseguido finalizar nuestro proyecto de la forma en la que nos lo propusimos. Una de las mayores dificultades aparte de la programación fue reducir todo para que formaran una pieza a escala original y que todas las partes cerraron y  así  conseguir los resultados deseados en el conjunto.
 
 ## 5 PRESUPUESTO
-Arduino
-![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/arduinopresupuesto.jpg)
 
+Arduino
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/nanopresupesto.jpg)
 Giroscopio
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/giroscopiopresupuesto.jpg)
 
