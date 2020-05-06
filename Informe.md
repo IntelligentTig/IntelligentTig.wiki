@@ -59,7 +59,6 @@ El led RGB (Red, Green, Blue) es un led que combina estos tres colores para form
 
 Los colores del Led RGB vienen representados con números comprendidos entre el valor 0 y el valor 255. De esta forma, para componer el color rojo pondríamos el valor máximo del rojo y el valor mínimo de los otros colores, es decir, el rojo equivale a "R=255; G=0; B=0".
 
-Nosotros lo utilizaremos para saber en qué grados esta nuestra herramienta, es decir, como una especie de memoria, ya que según en el ángulo que esté la tig varia el color del RGB, para ello nos guiaremos con la rueda de newton.
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/RGB.jpg)
 
