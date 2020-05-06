@@ -154,12 +154,13 @@ https://naylampmechatronics.com/blog/45_Tutorial-MPU6050-Aceler%C3%B3metro-y-Gir
 
 
 **3D**
-En esta pagina hemos buscado partes para completar el chasis.
 
+Esta página hemos buscado partes para completar el chasis
 https://www.thingiverse.com/
 
 **Tinkercad**
 
+Esta página la hemos utilizado para simular las partes de los montajes de nuestro proyecto.    
 https://www.tinkercad.com/
  
 
