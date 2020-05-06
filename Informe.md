@@ -156,6 +156,7 @@ https://naylampmechatronics.com/blog/45_Tutorial-MPU6050-Aceler%C3%B3metro-y-Gir
 **3D**
 
 Esta página hemos buscado partes para completar el chasis
+
 https://www.thingiverse.com/
 
 **Tinkercad**
