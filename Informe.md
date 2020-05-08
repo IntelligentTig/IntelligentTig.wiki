@@ -8,7 +8,7 @@ La empresa intelligentTig tiene un proyecto de una herramienta para el departame
 El objetivo principal es que los alumnos de soldadura dispongan de una herramienta alternativa que no disponían. Para uso de aprendizaje sin riesgos, con una forma y peso similar a una tig real para aprender con esta herramienta antes de iniciarse con una real y así dominar varios aspectos y técnicas de que mecanizado de soldadura sin riesgo alguno. 
 
 ## 3 ESPECIFICACIONES 
-### Esquema  
+### Esquema de bloques  
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/esquema2.jpg)
 
