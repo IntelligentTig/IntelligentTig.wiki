@@ -71,34 +71,23 @@ El chasis seria una réplica exacta de la herramienta original para simular que 
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/chasis.jpg)
 
-### CONSTRUCCIÓN PASO A PASO CHASIS  
-El material que hemos utilizado para el chasis de la Tig tanto para la caja que guarda la batería y arduino es de PLA, impresos en una impresora 3D. Hemos hecho el chasis de la Tig en 2 piezas para poder introducir los componentes en su interior. 
-Además de hacer varios soportes adicionales añadidos al chasis de Tig varios componentes, para pantalla, giroscopio y sensor distancia. Dichos soportes también fueron impresos en PLA en una impresora 3D.  
+### FUNCIONAMIENTO PASO A PASO   
 
-1.- Primeramente vemos como funciona el giroscopio, como poder juntarlo a la pantalla y como programarlo para que nos displaye los grados en la pantalla. Además del sensor de distancia también como funciona y su calibración.
-
-El giroscopio detecta los grados en base a la fuerza gravitacional y en base a una calibración previa. Después la pantalla nos proporciona los datos del giroscopio de forma digital, en la cual podremos dividir los datos en ella para reflejar los grados de más de un eje(X, Y o Z). El arduino seria el controlador del sensor giroscopio y de la pantalla. La programación será en arduino lenguaje C++.
-
-2.- Ahora una vez puesto en funcionamiento el giroscopio, pantalla y arduino, con una librería calibraremos nuestro sensor giroscopio. Una vez haya hecho sus lecturas correspondientes y calibremos con la ayuda del monitor serial, añadiremos un nuevo programa para que displaye los datos del giroscopio nuestra pantalla.
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/protoboard.jpg)
 
-3.- Una vez puesto en marcha también nuestro sensor de distancia, lo calibramos con ayuda del monitor serial y como salida le pusimos 3 led delimitando la distancia en 3 partes, Muy cerca,
-Distancia correcta y Fuera de rango. Todo ello conectado también con arduino y sus propias librerías y partes de programación.
+
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/protoboard%20DISTANCIA.jpg)
 
-4.- Hemos hecho un gran avance pero ahora toca unir todo los programas a uno, y además le añadimos un led más RGBW y su parte de programación correspondiente.
-El led RGBW es una salida del giroscopio para hacer referencia a los grados mediante la rueda de colores de Newton.
+
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/rueda%20newton.jpg)
 
-5.- Ahora colocamos los componentes en sus correspondientes soportes y pasando el cableado por el interior del chasis de la Tig procedemos a pegar las dos piezas con pegamento. Una vez seco y con el cableado pasado por la tig lo forramos con tubo termorretráctil hasta la caja, impresa en PLA, donde tenemos ubicado el arduino y la bateria.
 
-6.- Para finalizar ajustamos nuestra herramienta Tig para realizar pruebas de mecanizado con ellas de forma correcta sin errores y de forma precisa en la pantalla y leds.
 
-### PLANOS
- Esquema general 
+### PLANO 
+ Esquema general eléctrico  
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/esquemageneral.jpg)
 
