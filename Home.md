@@ -97,6 +97,10 @@ El led RGBW es una salida del giroscopio para hacer referencia a los grados medi
 
 6.- Para finalizar ajustamos nuestra herramienta Tig para realizar pruebas de mecanizado con ellas de forma correcta sin errores y de forma precisa en la pantalla y leds.
 
+### PLANOS
+ Esquema general 
+
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/esquemageneral.jpg)
 
 ## 4 PUESTO A PUNTO Y TESTEO
 
