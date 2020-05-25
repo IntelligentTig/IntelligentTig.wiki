@@ -107,6 +107,8 @@ La segunda fase es la parte mecánica y electrónica de nuestro reto. Todo lo qu
 ## 5 PRESUPUESTO
 Para nuestro proyecto hemos utilizado los recursos que teníamos a nuestro alcance pero haremos el presupuesto del hipotético caso de que hubiésemos comprado todos los componentes para hacer nuestro proyecto.
 
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/tabla%20presupuesto.jpg)
+
  
  
 ## 6 CONCLUSIONES
