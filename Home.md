@@ -71,16 +71,27 @@ El chasis seria una réplica exacta de la herramienta original para simular que 
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/chasis.jpg)
 
-### FUNCIONAMIENTO PASO A PASO   
-
+### FUNCIONAMIENTO PASO A PASO
+El funcionamiento se basa en las decisiones que toma el microcontrolador sobre las variables de entrada.
+Para controlarlas tenemos la programación, que tiene en cuenta las variables de entrada,que en nuestro caso serian los datos recibidos del giroscopio y sensor de distancia.
+El giroscopio y el sensor de distancia tienen 2 pines para la transmisión de datos, SDA SCL. Atraves de ellos enviaremos y recibiremos datos desde el microcontrolador.
+En la programación tendremos una librería para calibrar el giroscopio antes de hacer mediciones con él.
+Una vez tengamos el giroscopio calibrado en nuestra situación de reposo, habría que escalar en nuestra programación los datos.El sensor de distancia también necesitamos escalarlo para la programación, nosotros lo escalaremos en milímetros.
+Con cada dato recibido por los sensores y por el microcontrolador, mediante la programación activara variables de salida.
+En nuestro caso el giroscopio tendrá como salida una pantalla oled para displayar los grados en los que se mueve el giroscopio.Además de un led RGB que cambiara de color en base a los grados.
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/protoboard.jpg)
 
-
+En el caso del sensor de distancia en función de la distancia que mida, nosotros en la programación escalaremos en milímetros la distancia a medir, y las clasificamos en 3 tipos de grupos; Distancia-Muy cerca, Distancia-Correcta, Distancia-Fuera de rango. Para cada clasificación de los 3 grupos tendremos un led como salida de los datos de lectura del sensor de distancia. Siendo esta la clasificación; Ledrojo1: la distancia es muy cerca. Ledverde2: la distancia es correcta. Ledrojo3: la distancia fuera de rango.
+Una vez hecha su programación, el sensor de distancia tomara los datos, en milímetros, los enviara al microcontrolador en el cual está la programación, para que cuando la distancia sea muy cercana o muy lejana se encienda el led rojo, y cuando la distancia de la punta de la herramienta Tig sea la correcta, a 2mm, se encenderá el led verde.
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/protoboard%20DISTANCIA.jpg)
-
-
+En el caso del giroscopio una vez lo hayamos calibrado con su librería previamente procederemos a escalarlo, en nuestro caso lo escalamos de -90º a 90º,  en la programación para poder visualizar en la pantalla los grados.
+También hay que hacer la programación para que escale en la pantalla ambos grados, el Eje X y Eje Y, dividiendo la pantalla en dos para los datos de ambos ejes.
+Ambos grados procederemos a añadir un RGB también para que según varíen los grados de los ejes, el color también variara.
+Por ultimo hay que escalar también el led RGB, lo escalamos en base a la rueda de colores de Newton. Para que nos indique un color según en el grado en el que se encuentra la Tig.
+Una vez hecha su programación, el giroscopio tomara los datos los enviara al microcontrolador en el cual está la programación. Para displayar en la pantalla los grados en los que se mueva al instante la herramienta tig,
+tanto en el Eje X como en el Eje Y. Además como hemos mencionado antes del led RGB que también al instante cambia de color según se vaya moviendo la herramienta en ambos ejes.
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/rueda%20newton.jpg)
 
