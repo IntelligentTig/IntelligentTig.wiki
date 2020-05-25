@@ -95,6 +95,21 @@ tanto en el Eje X como en el Eje Y. Además como hemos mencionado antes del led 
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/rueda%20newton.jpg)
 
+### CONSUMOS 
+La primera conclusión si vas a usar un Arduino con baterías es que procures usar un Arduino Nano.
+Porque parece que bate el record de eficiencia energética de los Arduinos.
+
+El Nano tuvo un re-diseño reciente para esto precisamente y daros cuenta de que no incluye un regulador de tensión,
+porque solo se puede alimentar por USB a 5V, o alimentándolo directamente con un fuente externa de 5V
+y quitar ese chip libera ya unos 10 mAh de consumo.
+
+Arduino Nano tiene un consumo de 15mA
+El giroscopio MPU6050 tiene un consumo de 500μA.
+El sensor de distancia Vl53LOX tiene un consumo máximo 18mA.
+El led neopixel RGB tiene un consumo de 1μA.
+Nuestra herramienta Tig en todo su conjunto con todo los componentes tiene un consumo máximo de 34mA, nuestra batería dispone de 1200mA de almacenamiento,
+dispondrá de una duración de batería nuestra Tig de (1200 mAh / 34 mA =) 35,29 horas
+
 
 
 ### PLANO 
