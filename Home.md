@@ -107,36 +107,7 @@ La segunda fase es la parte mecánica y electrónica de nuestro reto. Todo lo qu
 ## 5 PRESUPUESTO
 Para nuestro proyecto hemos utilizado los recursos que teníamos a nuestro alcance pero haremos el presupuesto del hipotético caso de que hubiésemos comprado todos los componentes para hacer nuestro proyecto.
 
-Arduino
-![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/nanopresupesto.jpg)
-
-Giroscopio
-![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/giroscopiopresupuesto.jpg)
-
-Sensor de distancia
-![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/sensor%20de%20distancia%20presupuesto.jpg)
-
-Pantalla oled
-![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/pantalla%20oled%20presupuesto.jpg)
  
-Leds
-![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/LEDS.jpg)
-
-Cables
-![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/CABLE.jpg)
-
-WRGB
-![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/RGBpresupuesto.jpg)
-
-## Total precio:
-* Arduino:3,24€
-* Giroscopio: 0,53€
-* Sensor de distancia:1,96€
-* Pantalla oled:1,67€
-* Leds:0,94€
-* Cables:0,95€
-* WRGB:5,56€
-## Total presupuesto: 20,24€ gastos de envió incluidos. 
  
 ## 6 CONCLUSIONES
 Ha sido un reto complicado debido a la escasa información de un simulador de aprendizaje de TIG. Prácticamente casi todo el proyecto ha sido búsqueda de información y programación en Arduino. Añadir que utilizamos una plataforma llamada Trello y que gracias a ella hemos llevado bastante al día el proyecto con una buena organización y control del tiempo que disponíamos.
