@@ -116,8 +116,12 @@ y quitar ese chip libera ya unos 10 mAh de consumo.
   horas.
 
 
-### PLANO 
- Esquema general eléctrico  
+### PLANOS
+ Distribución de todos los componentes en nuestro simulador de TIG.
+![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/tigplano.jpg)
+
+
+ Esquema general eléctrico realizador en proteus.  
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/esquemageneral.jpg)
 
