@@ -71,7 +71,7 @@ El chasis seria una réplica exacta de la herramienta original para simular que 
 
 ![](https://github.com/IntelligentTig/IntelligentTig/blob/master/imagenes/chasis.jpg)
 
-### FUNCIONAMIENTO PASO A PASO
+### FUNCIONAMIENTO 
 El funcionamiento se basa en las decisiones que toma el microcontrolador sobre las variables de entrada.
 Para controlarlas tenemos la programación, que tiene en cuenta las variables de entrada,que en nuestro caso serian los datos recibidos del giroscopio y sensor de distancia.
 El giroscopio y el sensor de distancia tienen 2 pines para la transmisión de datos, SDA SCL. Atraves de ellos enviaremos y recibiremos datos desde el microcontrolador.
